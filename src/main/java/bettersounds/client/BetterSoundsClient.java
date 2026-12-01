@@ -17,10 +17,20 @@ public class BetterSoundsClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
+		SoundConfig.installDefaultsIfFirstRun();
 		SoundConfig startCfg = SoundConfig.load();
 		SoundRuntime.rebuild(startCfg);
 		try {
-			PackBuilder.build(startCfg, false); // pack harus sudah ada sebelum resource pertama dimuat
+			// render ulang hanya kalau ada suara Library yang butuh render tapi hasilnya belum ada
+			boolean needRender = false;
+			for (String rel : SoundConfig.allMembers()) {
+				if (startCfg.needsRender(rel)
+						&& !java.nio.file.Files.exists(SoundConfig.RENDER_DIR.resolve(SoundConfig.stem(rel) + ".wav"))) {
+					needRender = true;
+					break;
+				}
+			}
+			PackBuilder.build(startCfg, needRender); // pack harus sudah ada sebelum resource pertama dimuat
 		} catch (Exception e) {
 			SoundConfig.LOGGER.error("Gagal membuat pack Better Sounds saat start", e);
 		}

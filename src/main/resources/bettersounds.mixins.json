@@ -16,7 +16,10 @@
     "EditBoxMixin",
     "ChatScreenMixin",
     "MouseHandlerMixin",
-    "CreativeModeInventoryScreenMixin"
+    "CreativeModeInventoryScreenMixin",
+    "ClientLevelMixin",
+    "BowItemMixin",
+    "TridentItemMixin"
   ],
   "injectors": {
     "defaultRequire": 0

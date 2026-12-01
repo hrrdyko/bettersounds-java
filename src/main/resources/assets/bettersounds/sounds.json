@@ -1,182 +1,1025 @@
 {
-  "item.drop": {
-    "sounds": [
-      "minecraft:better/random/pop"
-    ]
-  },
-  "ui.hotbar_scroll": {
-    "sounds": [
-      "ui/hotbar_scroll"
-    ]
-  },
-  "ui.slider_scroll": {
-    "sounds": [
-      "ui/slider_scroll"
-    ]
-  },
-  "ui.hover": {
-    "sounds": [
-      "ui/hover"
-    ]
-  },
-  "ui.gui_open": {
-    "sounds": [
-      "ui/gui_open"
-    ]
-  },
-  "ui.gui_close": {
-    "sounds": [
-      "ui/gui_close"
-    ]
-  },
-  "ui.inventory_open": {
-    "sounds": [
-      "ui/inventory_open"
-    ]
-  },
-  "ui.inventory_close": {
-    "sounds": [
-      "ui/inventory_close"
-    ]
-  },
-  "ui.chat_open": {
-    "sounds": [
-      "ui/chat_open"
-    ]
-  },
-  "ui.chat_close": {
-    "sounds": [
-      "ui/chat_close"
-    ]
-  },
-  "ui.world_join": {
-    "sounds": [
-      "ui/world_join"
-    ]
-  },
-  "ui.chat_type": {
-    "sounds": [
-      "ui/chat_type"
-    ]
-  },
-  "ui.chat_delete": {
-    "sounds": [
-      "ui/chat_delete"
-    ]
-  },
-  "ui.chat_send": {
-    "sounds": [
-      "ui/chat_send"
-    ]
-  },
-  "item.swing.sword": {
-    "sounds": [
-      "ui/swing_sword"
-    ]
-  },
-  "item.swing.axe": {
-    "sounds": [
-      "ui/swing_axe"
-    ]
-  },
-  "item.swing.pickaxe": {
-    "sounds": [
-      "ui/swing_pickaxe"
-    ]
-  },
-  "item.swing.shovel": {
-    "sounds": [
-      "ui/swing_shovel"
-    ]
-  },
-  "item.swing.hoe": {
-    "sounds": [
-      "ui/swing_hoe"
-    ]
-  },
-  "item.swing.trident": {
-    "sounds": [
-      "ui/swing_trident"
-    ]
-  },
-  "item.swing.mace": {
-    "sounds": [
-      "ui/swing_mace"
-    ]
-  },
-  "item.swing.fist": {
-    "sounds": [
-      "ui/swing_fist"
-    ]
-  },
-  "item.swing.item": {
-    "sounds": [
-      "ui/swing_item"
-    ]
-  },
-  "item.select.sword": {
-    "sounds": [
-      "ui/select_sword"
-    ]
-  },
-  "item.select.axe": {
-    "sounds": [
-      "ui/select_axe"
-    ]
-  },
-  "item.select.pickaxe": {
-    "sounds": [
-      "ui/select_pickaxe"
-    ]
-  },
-  "item.select.shovel": {
-    "sounds": [
-      "ui/select_shovel"
-    ]
-  },
-  "item.select.hoe": {
-    "sounds": [
-      "ui/select_hoe"
-    ]
-  },
-  "item.select.trident": {
-    "sounds": [
-      "ui/select_trident"
-    ]
-  },
-  "item.select.mace": {
-    "sounds": [
-      "ui/select_mace"
-    ]
-  },
-  "item.select.ranged": {
-    "sounds": [
-      "ui/select_ranged"
-    ]
-  },
-  "item.select.armor": {
-    "sounds": [
-      "ui/select_armor"
-    ]
-  },
-  "item.select.block": {
-    "sounds": [
-      "ui/select_block"
-    ]
-  },
-  "item.select.shield": {
-    "sounds": [
-      "ui/select_shield"
-    ]
-  },
-  "item.select.item": {
-    "sounds": [
-      "ui/select_item"
-    ]
-  },
-  "ui.scroll": {
-    "sounds": [
-      "ui/scroll"
-    ]
-  }
+ "item.drop": {
+  "sounds": [
+   "minecraft:better/random/pop"
+  ]
+ },
+ "ui.hotbar_scroll": {
+  "sounds": [
+   "ui/hotbar_scroll"
+  ]
+ },
+ "ui.slider_scroll": {
+  "sounds": [
+   "ui/slider_scroll"
+  ]
+ },
+ "ui.hover": {
+  "sounds": [
+   "ui/hover"
+  ]
+ },
+ "ui.gui_open": {
+  "sounds": [
+   "ui/gui_open"
+  ]
+ },
+ "ui.gui_close": {
+  "sounds": [
+   "ui/gui_close"
+  ]
+ },
+ "ui.inventory_open": {
+  "sounds": [
+   "ui/inventory_open"
+  ]
+ },
+ "ui.inventory_close": {
+  "sounds": [
+   "ui/inventory_close"
+  ]
+ },
+ "ui.chat_open": {
+  "sounds": [
+   "ui/chat_open"
+  ]
+ },
+ "ui.chat_close": {
+  "sounds": [
+   "ui/chat_close"
+  ]
+ },
+ "ui.world_join": {
+  "sounds": [
+   "ui/world_join"
+  ]
+ },
+ "ui.chat_type": {
+  "sounds": [
+   "ui/chat_type"
+  ]
+ },
+ "ui.chat_delete": {
+  "sounds": [
+   "ui/chat_delete"
+  ]
+ },
+ "ui.chat_send": {
+  "sounds": [
+   "ui/chat_send"
+  ]
+ },
+ "item.swing.sword": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.axe": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.pickaxe": {
+  "sounds": [
+   "combat/swing/pickaxe/general/swing_pickaxe_01",
+   "combat/swing/pickaxe/general/swing_pickaxe_02",
+   "combat/swing/pickaxe/general/swing_pickaxe_03"
+  ]
+ },
+ "item.swing.shovel": {
+  "sounds": [
+   "ui/swing_shovel"
+  ]
+ },
+ "item.swing.hoe": {
+  "sounds": [
+   "ui/swing_hoe"
+  ]
+ },
+ "item.swing.trident": {
+  "sounds": [
+   "combat/swing/trident/swing_trident_01",
+   "combat/swing/trident/swing_trident_02",
+   "combat/swing/trident/swing_trident_03"
+  ]
+ },
+ "item.swing.mace": {
+  "sounds": [
+   "combat/swing/mace/swing_hammer_01",
+   "combat/swing/mace/swing_hammer_02",
+   "combat/swing/mace/swing_hammer_03"
+  ]
+ },
+ "item.swing.fist": {
+  "sounds": [
+   "combat/swing/empty_hand/punch_01",
+   "combat/swing/empty_hand/punch_02",
+   "combat/swing/empty_hand/punch_03",
+   "combat/swing/empty_hand/punch_04",
+   "combat/swing/empty_hand/punch_05",
+   "combat/swing/empty_hand/punch_06",
+   "combat/swing/empty_hand/punch_07",
+   "combat/swing/empty_hand/punch_08"
+  ]
+ },
+ "item.swing.item": {
+  "sounds": [
+   "ui/swing_item"
+  ]
+ },
+ "item.select.sword": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.axe": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.pickaxe": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.shovel": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.hoe": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.trident": {
+  "sounds": [
+   "combat/select/trident/select_trident"
+  ]
+ },
+ "item.select.mace": {
+  "sounds": [
+   "combat/select/mace/select_mace_01",
+   "combat/select/mace/select_mace_02",
+   "combat/select/mace/select_mace_03"
+  ]
+ },
+ "item.select.ranged": {
+  "sounds": [
+   "ui/select_ranged"
+  ]
+ },
+ "item.select.armor": {
+  "sounds": [
+   "ui/select_armor"
+  ]
+ },
+ "item.select.block": {
+  "sounds": [
+   "ui/select_block"
+  ]
+ },
+ "item.select.shield": {
+  "sounds": [
+   "ui/select_shield"
+  ]
+ },
+ "item.select.item": {
+  "sounds": [
+   "ui/select_item"
+  ]
+ },
+ "ui.scroll": {
+  "sounds": [
+   "ui/scroll"
+  ]
+ },
+ "combat.hit.club.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.club.knockback": {
+  "sounds": [
+   "combat/hit/club/knockback/hit_club_04",
+   "combat/hit/club/knockback/hit_club_05",
+   "combat/hit/club/knockback/hit_club_06"
+  ]
+ },
+ "combat.hit.club.strong": {
+  "sounds": [
+   "combat/hit/club/knockback/hit_club_04",
+   "combat/hit/club/knockback/hit_club_05",
+   "combat/hit/club/knockback/hit_club_06"
+  ]
+ },
+ "combat.hit.club.sweep": {
+  "sounds": [
+   "combat/hit/club/sweep/hit_club_01",
+   "combat/hit/club/sweep/hit_club_02",
+   "combat/hit/club/sweep/hit_club_03"
+  ]
+ },
+ "combat.hit.club.weak": {
+  "sounds": [
+   "combat/hit/club/sweep/hit_club_01",
+   "combat/hit/club/sweep/hit_club_02",
+   "combat/hit/club/sweep/hit_club_03"
+  ]
+ },
+ "combat.hit.dagger.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.dagger.knockback": {
+  "sounds": [
+   "combat/hit/dagger/knockback/hit_dagger_04",
+   "combat/hit/dagger/knockback/hit_dagger_05",
+   "combat/hit/dagger/knockback/hit_dagger_06"
+  ]
+ },
+ "combat.hit.dagger.strong": {
+  "sounds": [
+   "combat/hit/dagger/knockback/hit_dagger_04",
+   "combat/hit/dagger/knockback/hit_dagger_05",
+   "combat/hit/dagger/knockback/hit_dagger_06"
+  ]
+ },
+ "combat.hit.dagger.sweep": {
+  "sounds": [
+   "combat/hit/dagger/sweep/hit_dagger_01",
+   "combat/hit/dagger/sweep/hit_dagger_02",
+   "combat/hit/dagger/sweep/hit_dagger_03"
+  ]
+ },
+ "combat.hit.dagger.weak": {
+  "sounds": [
+   "combat/hit/dagger/sweep/hit_dagger_01",
+   "combat/hit/dagger/sweep/hit_dagger_02",
+   "combat/hit/dagger/sweep/hit_dagger_03"
+  ]
+ },
+ "combat.hit.gauntlet.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.gauntlet.knockback": {
+  "sounds": [
+   "combat/hit/gauntlet/knockback/hit_gauntlet_01",
+   "combat/hit/gauntlet/knockback/hit_gauntlet_02",
+   "combat/hit/gauntlet/knockback/hit_gauntlet_03"
+  ]
+ },
+ "combat.hit.gauntlet.strong": {
+  "sounds": [
+   "combat/hit/gauntlet/strong/hit_gauntlet_04",
+   "combat/hit/gauntlet/strong/hit_gauntlet_05",
+   "combat/hit/gauntlet/strong/hit_gauntlet_06"
+  ]
+ },
+ "combat.hit.gauntlet.sweep": {
+  "sounds": [
+   "combat/hit/gauntlet/sweep/hit_gauntlet_07"
+  ]
+ },
+ "combat.hit.gauntlet.weak": {
+  "sounds": [
+   "combat/hit/gauntlet/weak/hit_gauntlet_08",
+   "combat/hit/gauntlet/weak/hit_gauntlet_09",
+   "combat/hit/gauntlet/weak/hit_gauntlet_10",
+   "combat/hit/gauntlet/weak/hit_gauntlet_11"
+  ]
+ },
+ "combat.hit.glaive.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.katana.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.katana.knockback": {
+  "sounds": [
+   "combat/hit/katana/knockback/hit_katana_01",
+   "combat/hit/katana/knockback/hit_katana_02"
+  ]
+ },
+ "combat.hit.katana.strong": {
+  "sounds": [
+   "combat/hit/katana/knockback/hit_katana_01",
+   "combat/hit/katana/knockback/hit_katana_02"
+  ]
+ },
+ "combat.hit.katana.sweep": {
+  "sounds": [
+   "combat/hit/katana/sweep/hit_katana_03",
+   "combat/hit/katana/sweep/hit_katana_04"
+  ]
+ },
+ "combat.hit.katana.weak": {
+  "sounds": [
+   "combat/hit/katana/sweep/hit_katana_03",
+   "combat/hit/katana/sweep/hit_katana_04"
+  ]
+ },
+ "combat.hit.mace.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.mace.knockback": {
+  "sounds": [
+   "combat/hit/mace/knockback/hit_hammer_05",
+   "combat/hit/mace/knockback/hit_hammer_06",
+   "combat/hit/mace/knockback/hit_hammer_07",
+   "combat/hit/mace/knockback/hit_hammer_08"
+  ]
+ },
+ "combat.hit.mace.strong": {
+  "sounds": [
+   "combat/hit/mace/knockback/hit_hammer_05",
+   "combat/hit/mace/knockback/hit_hammer_06",
+   "combat/hit/mace/knockback/hit_hammer_07",
+   "combat/hit/mace/knockback/hit_hammer_08"
+  ]
+ },
+ "combat.hit.mace.sweep": {
+  "sounds": [
+   "combat/hit/mace/sweep/hit_hammer_01",
+   "combat/hit/mace/sweep/hit_hammer_02",
+   "combat/hit/mace/sweep/hit_hammer_03",
+   "combat/hit/mace/sweep/hit_hammer_04"
+  ]
+ },
+ "combat.hit.mace.weak": {
+  "sounds": [
+   "combat/hit/mace/sweep/hit_hammer_01",
+   "combat/hit/mace/sweep/hit_hammer_02",
+   "combat/hit/mace/sweep/hit_hammer_03",
+   "combat/hit/mace/sweep/hit_hammer_04"
+  ]
+ },
+ "combat.hit.scythe.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.scythe.knockback": {
+  "sounds": [
+   "combat/hit/scythe/knockback/hit_scythe_04",
+   "combat/hit/scythe/knockback/hit_scythe_05",
+   "combat/hit/scythe/knockback/hit_scythe_06"
+  ]
+ },
+ "combat.hit.scythe.strong": {
+  "sounds": [
+   "combat/hit/scythe/knockback/hit_scythe_04",
+   "combat/hit/scythe/knockback/hit_scythe_05",
+   "combat/hit/scythe/knockback/hit_scythe_06"
+  ]
+ },
+ "combat.hit.scythe.sweep": {
+  "sounds": [
+   "combat/hit/scythe/sweep/hit_scythe_01",
+   "combat/hit/scythe/sweep/hit_scythe_02",
+   "combat/hit/scythe/sweep/hit_scythe_03"
+  ]
+ },
+ "combat.hit.scythe.weak": {
+  "sounds": [
+   "combat/hit/scythe/sweep/hit_scythe_01",
+   "combat/hit/scythe/sweep/hit_scythe_02",
+   "combat/hit/scythe/sweep/hit_scythe_03"
+  ]
+ },
+ "combat.hit.sickle.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.sickle.knockback": {
+  "sounds": [
+   "combat/hit/sickle/knockback/hit_sickle_06",
+   "combat/hit/sickle/knockback/hit_sickle_07"
+  ]
+ },
+ "combat.hit.sickle.strong": {
+  "sounds": [
+   "combat/hit/sickle/knockback/hit_sickle_06",
+   "combat/hit/sickle/knockback/hit_sickle_07"
+  ]
+ },
+ "combat.hit.sickle.sweep": {
+  "sounds": [
+   "combat/hit/sickle/sweep/hit_sickle_01",
+   "combat/hit/sickle/sweep/hit_sickle_02",
+   "combat/hit/sickle/sweep/hit_sickle_03",
+   "combat/hit/sickle/sweep/hit_sickle_04",
+   "combat/hit/sickle/sweep/hit_sickle_05"
+  ]
+ },
+ "combat.hit.sickle.weak": {
+  "sounds": [
+   "combat/hit/sickle/sweep/hit_sickle_01",
+   "combat/hit/sickle/sweep/hit_sickle_02",
+   "combat/hit/sickle/sweep/hit_sickle_03",
+   "combat/hit/sickle/sweep/hit_sickle_04",
+   "combat/hit/sickle/sweep/hit_sickle_05"
+  ]
+ },
+ "combat.hit.spear.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.spear.knockback": {
+  "sounds": [
+   "combat/hit/spear/knockback/hit_spear_05"
+  ]
+ },
+ "combat.hit.spear.strong": {
+  "sounds": [
+   "combat/hit/spear/strong/hit_spear_01",
+   "combat/hit/spear/strong/hit_spear_02",
+   "combat/hit/spear/strong/hit_spear_03",
+   "combat/hit/spear/strong/hit_spear_04"
+  ]
+ },
+ "combat.hit.spear.sweep": {
+  "sounds": [
+   "combat/hit/spear/strong/hit_spear_01",
+   "combat/hit/spear/strong/hit_spear_02",
+   "combat/hit/spear/strong/hit_spear_03",
+   "combat/hit/spear/strong/hit_spear_04"
+  ]
+ },
+ "combat.hit.spear.weak": {
+  "sounds": [
+   "combat/hit/spear/weak/hit_spear_06"
+  ]
+ },
+ "combat.hit.staff.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.staff.knockback": {
+  "sounds": [
+   "combat/hit/staff/knockback/hit_staff_04",
+   "combat/hit/staff/knockback/hit_staff_05",
+   "combat/hit/staff/knockback/hit_staff_06"
+  ]
+ },
+ "combat.hit.staff.strong": {
+  "sounds": [
+   "combat/hit/staff/knockback/hit_staff_04",
+   "combat/hit/staff/knockback/hit_staff_05",
+   "combat/hit/staff/knockback/hit_staff_06"
+  ]
+ },
+ "combat.hit.staff.sweep": {
+  "sounds": [
+   "combat/hit/staff/sweep/hit_staff_01",
+   "combat/hit/staff/sweep/hit_staff_02",
+   "combat/hit/staff/sweep/hit_staff_03"
+  ]
+ },
+ "combat.hit.staff.weak": {
+  "sounds": [
+   "combat/hit/staff/weak/hit_staff_07",
+   "combat/hit/staff/weak/hit_staff_08",
+   "combat/hit/staff/weak/hit_staff_09"
+  ]
+ },
+ "combat.hit.axe.strong": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_01",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_02",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_03",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_04",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_05"
+  ]
+ },
+ "combat.hit.axe.weak": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/axe/weak/hit_axe_weak_01"
+  ]
+ },
+ "combat.hit.general.crit": {
+  "sounds": [
+   "combat/hit/club/crit/crit_01",
+   "combat/hit/club/crit/crit_02",
+   "combat/hit/club/crit/crit_03",
+   "combat/hit/club/crit/crit_04"
+  ]
+ },
+ "combat.hit.general.knockback": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_01",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_02",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_03",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_04",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_05",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_06",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_07",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_08"
+  ]
+ },
+ "combat.hit.general.strong": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_01",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_02",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_03",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_04",
+   "combat/hit/weapon_n_tool/axe/strong/hit_axe_strong_05"
+  ]
+ },
+ "combat.hit.general.weak": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/axe/weak/hit_axe_weak_01"
+  ]
+ },
+ "combat.hit.sword.knockback": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_01",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_02",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_03",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_04",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_05",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_06",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_07",
+   "combat/hit/weapon_n_tool/general/knockback/hit_sword_knockback_08"
+  ]
+ },
+ "combat.hit.sword.strong": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/sword/strong/hit_sword_strong_01",
+   "combat/hit/weapon_n_tool/sword/strong/hit_sword_strong_02",
+   "combat/hit/weapon_n_tool/sword/strong/hit_sword_strong_03",
+   "combat/hit/weapon_n_tool/sword/strong/hit_sword_strong_04"
+  ]
+ },
+ "combat.hit.sword.sweep": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_01",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_02",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_03",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_04",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_05",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_06",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_07",
+   "combat/hit/weapon_n_tool/sword/sweep/hit_sword_sweep_08"
+  ]
+ },
+ "combat.hit.sword.weak": {
+  "sounds": [
+   "combat/hit/weapon_n_tool/sword/weak/hit_sword_weak_01",
+   "combat/hit/weapon_n_tool/sword/weak/hit_sword_weak_02",
+   "combat/hit/weapon_n_tool/sword/weak/hit_sword_weak_03",
+   "combat/hit/weapon_n_tool/sword/weak/hit_sword_weak_04"
+  ]
+ },
+ "combat.hit.whip.knockback": {
+  "sounds": [
+   "combat/hit/whip/knockback/hit_whip_05",
+   "combat/hit/whip/knockback/hit_whip_06",
+   "combat/hit/whip/knockback/hit_whip_07",
+   "combat/hit/whip/knockback/hit_whip_08"
+  ]
+ },
+ "combat.hit.whip.strong": {
+  "sounds": [
+   "combat/hit/whip/strong/hit_whip_01",
+   "combat/hit/whip/strong/hit_whip_02",
+   "combat/hit/whip/strong/hit_whip_03",
+   "combat/hit/whip/strong/hit_whip_04"
+  ]
+ },
+ "combat.hit.whip.sweep": {
+  "sounds": [
+   "combat/hit/whip/strong/hit_whip_01",
+   "combat/hit/whip/strong/hit_whip_02",
+   "combat/hit/whip/strong/hit_whip_03",
+   "combat/hit/whip/strong/hit_whip_04"
+  ]
+ },
+ "combat.hit.whip.weak": {
+  "sounds": [
+   "combat/hit/whip/weak/hit_whip_09",
+   "combat/hit/whip/weak/hit_whip_10",
+   "combat/hit/whip/weak/hit_whip_11",
+   "combat/hit/whip/weak/hit_whip_12"
+  ]
+ },
+ "item.swing.sword.copper": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.sword.diamond": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.sword.gold": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.sword.iron": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.sword.netherite": {
+  "sounds": [
+   "combat/swing/sword/copper/swing_sword_metal_01",
+   "combat/swing/sword/copper/swing_sword_metal_02",
+   "combat/swing/sword/copper/swing_sword_metal_03",
+   "combat/swing/sword/copper/swing_sword_metal_04",
+   "combat/swing/sword/copper/swing_sword_metal_05"
+  ]
+ },
+ "item.swing.sword.stone": {
+  "sounds": [
+   "combat/swing/sword/stone/swing_sword_stone_01",
+   "combat/swing/sword/stone/swing_sword_stone_02"
+  ]
+ },
+ "item.swing.sword.wooden": {
+  "sounds": [
+   "combat/swing/rods/swing_sword_wooden_01",
+   "combat/swing/rods/swing_sword_wooden_02",
+   "combat/swing/rods/swing_sword_wooden_03",
+   "combat/swing/rods/swing_sword_wooden_04"
+  ]
+ },
+ "item.swing.axe.copper": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.axe.diamond": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.axe.gold": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.axe.iron": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.axe.netherite": {
+  "sounds": [
+   "combat/swing/axe/copper/swing_axe_heavy_01",
+   "combat/swing/axe/copper/swing_axe_heavy_02",
+   "combat/swing/axe/copper/swing_axe_heavy_03"
+  ]
+ },
+ "item.swing.axe.stone": {
+  "sounds": [
+   "combat/swing/axe/stone/swing_axe_01",
+   "combat/swing/axe/stone/swing_axe_02",
+   "combat/swing/axe/stone/swing_axe_03"
+  ]
+ },
+ "item.swing.axe.wooden": {
+  "sounds": [
+   "combat/swing/axe/stone/swing_axe_01",
+   "combat/swing/axe/stone/swing_axe_02",
+   "combat/swing/axe/stone/swing_axe_03"
+  ]
+ },
+ "item.swing.club": {
+  "sounds": [
+   "combat/swing/club/swing_club_01",
+   "combat/swing/club/swing_club_02",
+   "combat/swing/club/swing_club_03"
+  ]
+ },
+ "item.swing.dagger": {
+  "sounds": [
+   "combat/swing/dagger/swing_dagger_01",
+   "combat/swing/dagger/swing_dagger_02",
+   "combat/swing/dagger/swing_dagger_03",
+   "combat/swing/dagger/swing_dagger_04"
+  ]
+ },
+ "item.swing.gauntlet": {
+  "sounds": [
+   "combat/hit/gauntlet/sweep/hit_gauntlet_07",
+   "combat/swing/gauntlet/swing_gauntlet_02",
+   "combat/swing/gauntlet/swing_gauntlet_03",
+   "combat/swing/gauntlet/swing_gauntlet_04",
+   "combat/swing/gauntlet/swing_gauntlet_05",
+   "combat/swing/gauntlet/swing_gauntlet_06",
+   "combat/swing/gauntlet/swing_gauntlet_07",
+   "combat/swing/gauntlet/swing_gauntlet_08"
+  ]
+ },
+ "item.swing.glaive": {
+  "sounds": [
+   "combat/swing/glaive/swing_glaive_01",
+   "combat/swing/glaive/swing_glaive_02",
+   "combat/swing/glaive/swing_glaive_03",
+   "combat/swing/glaive/swing_glaive_04",
+   "combat/swing/glaive/swing_glaive_05"
+  ]
+ },
+ "item.swing.katana": {
+  "sounds": [
+   "combat/swing/katana/swing_katana_01",
+   "combat/swing/katana/swing_katana_02",
+   "combat/swing/katana/swing_katana_03"
+  ]
+ },
+ "item.swing.scythe": {
+  "sounds": [
+   "combat/swing/scythe/swing_scythe_01",
+   "combat/swing/scythe/swing_scythe_02",
+   "combat/swing/scythe/swing_scythe_03",
+   "combat/swing/scythe/swing_scythe_04",
+   "combat/swing/scythe/swing_scythe_05",
+   "combat/swing/scythe/swing_scythe_06",
+   "combat/swing/scythe/swing_scythe_07"
+  ]
+ },
+ "item.swing.sickle": {
+  "sounds": [
+   "combat/swing/sickle/swing_sickle_01",
+   "combat/swing/sickle/swing_sickle_02",
+   "combat/swing/sickle/swing_sickle_03",
+   "combat/swing/sickle/swing_sickle_04",
+   "combat/swing/sickle/swing_sickle_05"
+  ]
+ },
+ "item.swing.spear": {
+  "sounds": [
+   "combat/swing/spear/swing_spear_01",
+   "combat/swing/spear/swing_spear_02",
+   "combat/swing/spear/swing_spear_03"
+  ]
+ },
+ "item.swing.staff": {
+  "sounds": [
+   "combat/swing/staff/swing_staff_01",
+   "combat/swing/staff/swing_staff_02",
+   "combat/swing/staff/swing_staff_03",
+   "combat/swing/staff/swing_staff_04",
+   "combat/swing/staff/swing_staff_05",
+   "combat/swing/staff/swing_staff_06",
+   "combat/swing/staff/swing_staff_07",
+   "combat/swing/staff/swing_staff_08",
+   "combat/swing/staff/swing_staff_09"
+  ]
+ },
+ "item.swing.whip": {
+  "sounds": [
+   "combat/swing/whip/swing_whip_01",
+   "combat/swing/whip/swing_whip_02",
+   "combat/swing/whip/swing_whip_03",
+   "combat/swing/whip/swing_whip_04"
+  ]
+ },
+ "item.swing.rods": {
+  "sounds": [
+   "combat/swing/rods/swing_sword_wooden_01",
+   "combat/swing/rods/swing_sword_wooden_02",
+   "combat/swing/rods/swing_sword_wooden_03",
+   "combat/swing/rods/swing_sword_wooden_04"
+  ]
+ },
+ "item.select.sword.copper": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.sword.diamond": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.sword.gold": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.sword.iron": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.sword.netherite": {
+  "sounds": [
+   "combat/select/sword/copper/select_sword_metal_01",
+   "combat/select/sword/copper/select_sword_metal_02",
+   "combat/select/sword/copper/select_sword_metal_03"
+  ]
+ },
+ "item.select.sword.stone": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.sword.wooden": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.pickaxe.copper": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.pickaxe.diamond": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.pickaxe.gold": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.pickaxe.iron": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.pickaxe.netherite": {
+  "sounds": [
+   "combat/select/pickaxe/copper/select_pickaxe_metal_01",
+   "combat/select/pickaxe/copper/select_pickaxe_metal_02"
+  ]
+ },
+ "item.select.pickaxe.stone": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.pickaxe.wooden": {
+  "sounds": [
+   "combat/select/axe/general/select_general_01",
+   "combat/select/axe/general/select_general_02",
+   "combat/select/axe/general/select_general_03"
+  ]
+ },
+ "item.select.bow": {
+  "sounds": [
+   "combat/select/bow/select_bow_01"
+  ]
+ },
+ "item.select.crossbow": {
+  "sounds": [
+   "combat/select/bow/select_bow_01"
+  ]
+ },
+ "item.select.club": {
+  "sounds": [
+   "combat/select/club/select_club_01",
+   "combat/select/club/select_club_02",
+   "combat/select/club/select_club_03"
+  ]
+ },
+ "item.select.glaive": {
+  "sounds": [
+   "combat/select/glaive/select_glaive_01",
+   "combat/select/glaive/select_glaive_02",
+   "combat/select/glaive/select_glaive_03",
+   "combat/select/glaive/select_glaive_04"
+  ]
+ },
+ "item.select.katana": {
+  "sounds": [
+   "combat/select/katana/select_katana_01"
+  ]
+ },
+ "item.select.spear": {
+  "sounds": [
+   "combat/select/spear/select_spear_01"
+  ]
+ },
+ "item.select.staff": {
+  "sounds": [
+   "combat/select/staff/select_staff_01",
+   "combat/select/staff/select_staff_02",
+   "combat/select/staff/select_staff_03"
+  ]
+ },
+ "item.select.whip": {
+  "sounds": [
+   "combat/select/whip/select_whip_01",
+   "combat/select/whip/select_whip_02",
+   "combat/select/whip/select_whip_03"
+  ]
+ },
+ "item.use.bow_charge": {
+  "sounds": [
+   "combat/use/bow/charge/use_bow_charge_01",
+   "combat/use/bow/charge/use_bow_charge_02",
+   "combat/use/bow/charge/use_bow_charge_03",
+   "combat/use/bow/charge/use_bow_charge_04"
+  ]
+ },
+ "item.use.trident_charge": {
+  "sounds": [
+   "combat/use/trident/charge/use_trident_charge_01"
+  ]
+ }
 }

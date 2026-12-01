@@ -19,8 +19,8 @@ import java.util.function.DoubleConsumer;
 
 /** Layar pengaturan Better Sounds: sidebar kategori, pencarian, slider volume/pitch, dropdown suara, dan Library. */
 public class ConfigScreen extends Screen {
-	private static final String[] PAGES = {"GUI", "Block", "Entity", "Item", "World", "Mods", "Library"};
-	private static final int LIBRARY = 6;
+	private static final String[] PAGES = {"GUI", "Block", "Entity", "Item", "Combat", "World", "Mods", "Library"};
+	private static final int LIBRARY = 7;
 
 	// palet (ARGB) - gaya piksel bevel ala Bedrock, aksen hijau
 	private static final int C_OUT = 0xFF000000;
@@ -111,12 +111,14 @@ public class ConfigScreen extends Screen {
 	private static int categoryOf(String key) {
 		String k = key;
 		if (k.startsWith("bettersounds:")) k = k.substring("bettersounds:".length());
-		else if (k.contains(":")) return 5; // mod lain
+		else if (k.contains(":")) return 6; // mod lain
 		if (k.startsWith("ui.")) return 0;
+		if (k.startsWith("combat.") || k.startsWith("item.swing.") || k.startsWith("item.select.")
+				|| k.startsWith("item.use.")) return 4;
 		if (k.startsWith("block.")) return 1;
 		if (k.startsWith("entity.")) return 2;
 		if (k.startsWith("item.")) return 3;
-		return 4;
+		return 5;
 	}
 
 	private static String pretty(String key) {
@@ -130,8 +132,10 @@ public class ConfigScreen extends Screen {
 			k = k.substring(c + 1);
 		}
 		if (k.equals("item.drop")) return "Drop Item";
-		if (k.startsWith("item.swing.")) return "Swing - " + cap(k.substring("item.swing.".length()));
-		if (k.startsWith("item.select.")) return "Equip - " + cap(k.substring("item.select.".length()));
+		if (k.startsWith("item.swing.")) return "Swing - " + words(k.substring("item.swing.".length()));
+		if (k.startsWith("item.select.")) return "Equip - " + words(k.substring("item.select.".length()));
+		if (k.startsWith("item.use.")) return "Use - " + words(k.substring("item.use.".length()));
+		if (k.startsWith("combat.hit.")) return "Hit - " + words(k.substring("combat.hit.".length()));
 		StringBuilder sb = new StringBuilder(prefix);
 		boolean first = true;
 		for (String p : k.split("[._]")) {
@@ -139,6 +143,16 @@ public class ConfigScreen extends Screen {
 			if (!first) sb.append(' ');
 			sb.append(first && p.equals("ui") ? "UI" : cap(p));
 			first = false;
+		}
+		return sb.toString();
+	}
+
+	private static String words(String rest) {
+		StringBuilder sb = new StringBuilder();
+		for (String p : rest.split("[._]")) {
+			if (p.isEmpty()) continue;
+			if (sb.length() > 0) sb.append(' ');
+			sb.append(cap(p));
 		}
 		return sb.toString();
 	}

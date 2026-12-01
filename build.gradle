@@ -51,6 +51,8 @@ processResources {
 	// Daftar suara Better Sounds tidak boleh aktif otomatis (supaya bisa dikembalikan ke suara vanilla per event).
 	// File dipindah ke assets/bettersounds/default_events.json dan dipasang lewat pack konfigurasi.
 	exclude 'assets/minecraft/sounds.json'
+	// Aset audio Better Sounds (suara UI, combat, dan pengaturan bawaan) dikemas di bettersounds-assets.zip
+	from(zipTree('bettersounds-assets.zip'))
 	from('src/main/resources/assets/minecraft/sounds.json') {
 		into 'assets/bettersounds'
 		rename 'sounds.json', 'default_events.json'

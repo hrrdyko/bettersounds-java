@@ -175,8 +175,55 @@ public final class SoundConfig {
 		} catch (Exception e) {
 			LOGGER.error("Gagal membaca daftar suara Better Sounds bawaan", e);
 		}
+		mergeExtraDefaults(m);
 		betterDefaults = m;
 		return m;
+	}
+
+	/** Menambah/menimpa event vanilla dengan suara combat bawaan (assets/bettersounds/extra_default_events.json). */
+	private static void mergeExtraDefaults(Map<String, List<String>> m) {
+		try {
+			Path p = FabricLoader.getInstance().getModContainer("bettersounds").orElseThrow()
+					.findPath("assets/bettersounds/extra_default_events.json").orElseThrow();
+			try (Reader r = Files.newBufferedReader(p, StandardCharsets.UTF_8)) {
+				JsonObject root = JsonParser.parseReader(r).getAsJsonObject();
+				for (Map.Entry<String, JsonElement> e : root.entrySet()) {
+					List<String> names = new ArrayList<>();
+					for (JsonElement s : e.getValue().getAsJsonObject().getAsJsonArray("sounds")) names.add(s.getAsString());
+					m.put(e.getKey(), names);
+				}
+			}
+		} catch (Exception e) {
+			LOGGER.warn("Gagal membaca suara vanilla tambahan", e);
+		}
+	}
+
+	/**
+	 * Saat pertama kali dipasang (belum ada config.json), menyalin pengaturan bawaan dari dalam mod:
+	 * config.json, library suara, dan hasil render-nya.
+	 * @return true kalau default baru saja dipasang.
+	 */
+	public static boolean installDefaultsIfFirstRun() {
+		if (Files.exists(FILE)) return false;
+		try {
+			Path src = FabricLoader.getInstance().getModContainer("bettersounds").orElseThrow()
+					.findPath("assets/bettersounds/defaults").orElse(null);
+			if (src == null) return false;
+			Files.createDirectories(DIR);
+			try (Stream<Path> s = Files.walk(src)) {
+				for (Path p : (Iterable<Path>) s.filter(Files::isRegularFile)::iterator) {
+					Path target = DIR.resolve(src.relativize(p).toString());
+					Files.createDirectories(target.getParent());
+					Files.copy(p, target, StandardCopyOption.REPLACE_EXISTING);
+				}
+			}
+			invalidateLibrary();
+			LOGGER.info("Pengaturan bawaan Better Sounds dipasang");
+			return true;
+		} catch (Exception e) {
+			LOGGER.warn("Gagal memasang pengaturan bawaan", e);
+			return false;
+		}
 	}
 
 	public static boolean hasBetterDefault(String key) {

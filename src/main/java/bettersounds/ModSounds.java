@@ -5,6 +5,15 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonParser;
+import net.fabricmc.loader.api.FabricLoader;
+
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -17,7 +26,7 @@ public final class ModSounds {
 
 	/** Kategori item untuk suara ayunan (swing) dan suara saat item dipilih di hotbar. */
 	public static final String[] SWING = {"sword", "axe", "pickaxe", "shovel", "hoe", "trident", "mace", "fist", "item"};
-	public static final String[] SELECT = {"sword", "axe", "pickaxe", "shovel", "hoe", "trident", "mace", "ranged",
+	public static final String[] SELECT = {"sword", "axe", "pickaxe", "shovel", "hoe", "trident", "mace",
 			"armor", "block", "shield", "item"};
 
 	private static final Map<String, SoundEvent> MAP = new HashMap<>();
@@ -46,6 +55,24 @@ public final class ModSounds {
 		reg("ui.chat_send");
 		for (String c : SWING) reg("item.swing." + c);
 		for (String c : SELECT) reg("item.select." + c);
+		registerFromFile();
+	}
+
+	/** Event tambahan (suara combat: hit, swing, select, use) dibaca dari assets/bettersounds/mod_events.json. */
+	private static void registerFromFile() {
+		try {
+			Path p = FabricLoader.getInstance().getModContainer(BetterSoundsMod.MOD_ID).orElseThrow()
+					.findPath("assets/bettersounds/mod_events.json").orElseThrow();
+			try (Reader r = Files.newBufferedReader(p, StandardCharsets.UTF_8)) {
+				JsonArray arr = JsonParser.parseReader(r).getAsJsonArray();
+				for (JsonElement e : arr) {
+					String path = e.getAsString();
+					if (!MAP.containsKey(path)) reg(path);
+				}
+			}
+		} catch (Exception e) {
+			System.err.println("[bettersounds] Gagal membaca mod_events.json: " + e);
+		}
 	}
 
 	private static SoundEvent reg(String path) {

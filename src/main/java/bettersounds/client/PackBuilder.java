@@ -65,7 +65,7 @@ public final class PackBuilder {
 			JsonArray arr = new JsonArray();
 			for (String name : d.getValue()) {
 				JsonObject s = new JsonObject();
-				s.addProperty("name", "minecraft:" + name);
+				s.addProperty("name", name.contains(":") ? name : "minecraft:" + name);
 				arr.add(s);
 			}
 			JsonObject ev = new JsonObject();

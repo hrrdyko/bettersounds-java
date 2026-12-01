@@ -21,6 +21,12 @@ Pack asli: https://www.curseforge.com/minecraft-bedrock/texture-packs/better-sou
     (atau taruh di `config/bettersounds/library/`).
   - Klik **Apply** untuk menyimpan dan me-reload suara. Semuanya tersimpan di `config/bettersounds/` dan dimuat otomatis oleh mod, tanpa resource pack terpisah.
 
+## Suara combat
+- Suara senjata khusus: ayunan (swing) per jenis dan bahan (pedang/kapak/pickaxe: kayu, batu, tembaga, besi, emas, diamond, netherite), suara saat item dipilih (select), suara menarik busur dan mengisi trident (use), dan suara hit per jenis senjata (pedang, kapak, mace, tombak/trident, club, dagger, gauntlet, glaive, katana, scythe, sickle, staff, whip) untuk serangan biasa, kritikal, knockback, sweep, dan lemah.
+- Suara hit mengikuti senjata yang dipegang penyerang. Senjata dari mod lain dikenali dari nama item (misalnya mengandung "katana" atau "dagger"); yang tidak dikenal memakai suara umum.
+- Semua suara ini muncul di tab **Combat** dan bisa diatur (volume, pitch, ganti suara) seperti event lain.
+- Pengaturan bawaan: saat pertama kali dipasang, mod memasang config dan library suara bawaan (suara UI pilihan pembuat).
+
 ## Library & editor
 - Impor suara sendiri lewat tombol **Files** / **Folder** di halaman Library, atau drag & drop file **.ogg, .mp3, .wav**, folder, atau **.zip** ke jendela game.
 - Folder atau .zip berisi banyak suara menjadi **grup**: saat dipilih untuk suatu event, variannya diputar acak (seperti suara stone bawaan).
@@ -30,6 +36,7 @@ Pack asli: https://www.curseforge.com/minecraft-bedrock/texture-packs/better-sou
 - Klik **Apply** supaya suara hasil edit dipakai game (dirender ke `config/bettersounds/rendered/`).
 
 ## Build
+Aset audio mod ini ada di `bettersounds-assets.zip` (digabung otomatis ke jar oleh Gradle).
 `sounds-assets.zip` diekstrak ke `src/main/resources` (otomatis di GitHub Actions), lalu `gradle build` (JDK 25).
 
 ## Kredit
