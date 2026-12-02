@@ -44,6 +44,8 @@ dependencies {
 }
 
 processResources {
+	// File suara lama di src/main/resources/assets/bettersounds/sounds yang sama dengan isi zip: pakai salah satu saja
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 	inputs.property "version", project.mod_version
 	filesMatching("fabric.mod.json") {
 		expand "version": project.mod_version
