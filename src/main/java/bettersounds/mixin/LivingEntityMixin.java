@@ -26,6 +26,7 @@ public abstract class LivingEntityMixin {
 		if (mc == null || player != mc.player || hand != InteractionHand.MAIN_HAND || self.isUsingItem()) return;
 		// menambang atau memasang blok juga mengayun tangan; itu bukan serangan
 		if (mc.hitResult != null && mc.hitResult.getType() == HitResult.Type.BLOCK) return;
+		bettersounds.client.Diag.swing++;
 		UiSounds.swing();
 	}
 
@@ -33,6 +34,7 @@ public abstract class LivingEntityMixin {
 	private void bettersounds$use(InteractionHand hand, CallbackInfo ci) {
 		LivingEntity self = (LivingEntity) (Object) this;
 		if (!(self instanceof Player player) || !self.level().isClientSide()) return;
+		bettersounds.client.Diag.use++;
 		UiSounds.itemUse(player, self.getItemInHand(hand));
 	}
 }

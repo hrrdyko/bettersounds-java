@@ -13,6 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class SoundEngineMixin {
 	@Inject(method = "play", at = @At("HEAD"), cancellable = true, require = 0)
 	private void bettersounds$hit(SoundInstance instance, CallbackInfoReturnable<SoundEngine.PlayResult> cir) {
+		bettersounds.client.Diag.engine++;
 		if (CombatSounds.tryReplace(instance)) cir.setReturnValue(SoundEngine.PlayResult.STARTED_SILENTLY);
 	}
 }

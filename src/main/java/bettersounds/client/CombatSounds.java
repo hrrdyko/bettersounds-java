@@ -21,6 +21,7 @@ public final class CombatSounds {
 		if (!(type.equals("crit") || type.equals("knockback") || type.equals("strong") || type.equals("sweep")
 				|| type.equals("weak"))) return false;
 
+		Diag.attack++;
 		// hanya serangan pemain sendiri: suara serangan diputar di posisi penyerang
 		double dx = inst.getX() - mc.player.getX();
 		double dy = inst.getY() - mc.player.getY();
@@ -35,7 +36,8 @@ public final class CombatSounds {
 			return false;
 		}
 		SoundConfig.LOGGER.info("[hit] {} ({}) -> {}", id, weapon, ev.location());
-		UiSounds.play(ev, inst.getPitch(), inst.getVolume());
+		// getVolume()/getPitch() belum boleh dipanggil di sini: suaranya belum di-resolve oleh game
+		UiSounds.play(ev, 0.95F + java.util.concurrent.ThreadLocalRandom.current().nextFloat() * 0.1F, 1.0F);
 		return true;
 	}
 }

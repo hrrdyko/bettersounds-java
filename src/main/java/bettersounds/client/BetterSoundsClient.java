@@ -56,6 +56,7 @@ public class BetterSoundsClient implements ClientModInitializer {
 			} else {
 				int now = mc.player.getInventory().getSelectedSlot();
 				if (lastSlot != -1 && now != lastSlot) {
+					Diag.select++;
 					UiSounds.hotbar();
 					UiSounds.select(mc.player.getMainHandItem());
 					UiSounds.itemOwn(mc.player.getMainHandItem());
