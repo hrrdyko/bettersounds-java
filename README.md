@@ -22,8 +22,8 @@ Pack asli: https://www.curseforge.com/minecraft-bedrock/texture-packs/better-sou
   - Klik **Apply** untuk menyimpan dan me-reload suara. Semuanya tersimpan di `config/bettersounds/` dan dimuat otomatis oleh mod, tanpa resource pack terpisah.
 
 ## Suara combat
-- Suara senjata khusus: ayunan (swing) per jenis dan bahan (pedang/kapak/pickaxe: kayu, batu, tembaga, besi, emas, diamond, netherite), suara saat item dipilih (select), suara menarik busur dan mengisi trident (use), dan suara hit per jenis senjata (pedang, kapak, mace, tombak/trident, club, dagger, gauntlet, glaive, katana, scythe, sickle, staff, whip) untuk serangan biasa, kritikal, knockback, sweep, dan lemah.
-- Suara hit mengikuti senjata yang dipegang penyerang. Senjata dari mod lain dikenali dari nama item (misalnya mengandung "katana" atau "dagger"); yang tidak dikenal memakai suara umum.
+- Suara senjata dan alat vanilla: ayunan (swing) per jenis dan bahan (pedang dan kapak: kayu, batu, tembaga, besi, emas, diamond, netherite; juga pickaxe, trident, mace, tombak, tangan kosong), suara saat item dipilih (select), suara menarik busur dan mengisi trident (use), dan suara hit per senjata (pedang, kapak, mace, tombak/trident, umum) untuk serangan biasa, kritikal, knockback, sweep, dan lemah.
+- Suara hit mengikuti senjata yang dipegang pemain.
 - Semua suara ini muncul di tab **Combat** dan bisa diatur (volume, pitch, ganti suara) seperti event lain.
 - Pengaturan bawaan: saat pertama kali dipasang, mod memasang config dan library suara bawaan (suara UI pilihan pembuat).
 

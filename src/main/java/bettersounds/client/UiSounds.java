@@ -27,7 +27,11 @@ public final class UiSounds {
 
 	public static void play(SoundEvent ev, float pitch, float volume) {
 		Minecraft mc = Minecraft.getInstance();
-		if (mc == null || ev == null) return;
+		if (mc == null) return;
+		if (ev == null) {
+			SoundConfig.LOGGER.warn("Event suara belum terdaftar (null), dilewati");
+			return;
+		}
 		try {
 			mc.getSoundManager().play(SimpleSoundInstance.forUI(ev, pitch, volume));
 		} catch (Throwable t) {
@@ -97,6 +101,8 @@ public final class UiSounds {
 		if (mc == null || mc.player == null || !throttle(SW, 130)) return;
 		ItemStack held = mc.player.getMainHandItem();
 		SoundEvent ev = held.isEmpty() ? ModSounds.get("item.swing.fist") : resolve("item.swing.", held, "item");
+		SoundConfig.LOGGER.info("[swing] {} -> {}", ItemCategory.path(held).isEmpty() ? "(kosong)" : ItemCategory.path(held),
+				ev == null ? "null" : ev.location());
 		play(ev, 1.0F, 0.7F);
 	}
 
@@ -116,7 +122,42 @@ public final class UiSounds {
 
 	private static boolean playSelect(ItemStack stack) {
 		if (stack == null || stack.isEmpty()) return false;
-		play(resolve("item.select.", stack, ItemCategory.fallback(stack)), 1.0F, 0.3F);
+		SoundEvent ev = resolve("item.select.", stack, ItemCategory.fallback(stack));
+		SoundConfig.LOGGER.info("[select] {} -> {}", ItemCategory.path(stack), ev == null ? "null" : ev.location());
+		play(ev, 1.0F, 0.3F);
+		return true;
+	}
+
+	/** Suara saat mulai menarik busur / mengisi trident (hanya untuk pemain lokal). */
+	public static void itemUse(net.minecraft.world.entity.player.Player player, ItemStack stack) {
+		Minecraft mc = Minecraft.getInstance();
+		if (mc == null || player != mc.player) return;
+		String p = ItemCategory.path(stack);
+		String event = p.equals("bow") ? "item.use.bow_charge" : p.equals("trident") ? "item.use.trident_charge" : null;
+		if (event == null) return;
+		SoundConfig.LOGGER.info("[use] {} -> {}", p, event);
+		play(ModSounds.get(event), 1.0F, 0.8F);
+	}
+
+	private static final long[] SC = {0}, IO = {0}, IT = {0};
+
+	/** Urutan pencarian: jenis+bahan (mis. sword.iron), jenis (sword), lalu kategori cadangan. */
+	private static SoundEvent resolve(String base, ItemStack stack, String fallback) {
+		String p = ItemCategory.path(stack);
+		String w = ItemCategory.weapon(p);
+		String m = ItemCategory.material(p);
+		SoundEvent e = null;
+		if (w != null && !m.equals("general")) e = ModSounds.get(base + w + "." + m);
+		if (e == null && w != null) e = ModSounds.get(base + w);
+		if (e == null) e = ModSounds.get(base + fallback);
+		return e;
+	}
+
+	private static boolean playSelect(ItemStack stack) {
+		if (stack == null || stack.isEmpty()) return false;
+		SoundEvent ev = resolve("item.select.", stack, ItemCategory.fallback(stack));
+		SoundConfig.LOGGER.info("[select] {} -> {}", ItemCategory.path(stack), ev == null ? "null" : ev.location());
+		play(ev, 1.0F, 0.3F);
 		return true;
 	}
 

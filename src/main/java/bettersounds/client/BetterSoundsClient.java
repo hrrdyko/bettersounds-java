@@ -12,6 +12,7 @@ import net.minecraft.resources.Identifier;
 
 public class BetterSoundsClient implements ClientModInitializer {
 	private static boolean openNext = false;
+	private static int lastSlot = -1;
 	private static boolean fallbackChecked = false;
 	private static KeyMapping openKey;
 
@@ -49,6 +50,18 @@ public class BetterSoundsClient implements ClientModInitializer {
 						})));
 
 		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
+			// suara pindah slot hotbar: dicek tiap tick (tanpa mixin)
+			if (mc.player == null) {
+				lastSlot = -1;
+			} else {
+				int now = mc.player.getInventory().getSelectedSlot();
+				if (lastSlot != -1 && now != lastSlot) {
+					UiSounds.hotbar();
+					UiSounds.select(mc.player.getMainHandItem());
+					UiSounds.itemOwn(mc.player.getMainHandItem());
+				}
+				lastSlot = now;
+			}
 			if (!fallbackChecked) {
 				fallbackChecked = true;
 				// kalau mixin pack tersembunyi tidak aktif, pasang cadangan lewat folder resourcepacks

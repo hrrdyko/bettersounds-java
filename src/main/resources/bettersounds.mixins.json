@@ -5,21 +5,18 @@
   "mixins": [
     "PackRepositoryMixin",
     "AbstractSoundInstanceMixin",
-    "InventoryMixin",
     "GuiMixin",
     "ClientPacketListenerMixin",
     "AbstractWidgetMixin",
     "AbstractSliderButtonMixin",
     "SoundBufferLibraryMixin",
-    "MinecraftMixin",
     "MultiPlayerGameModeMixin",
     "EditBoxMixin",
     "ChatScreenMixin",
     "MouseHandlerMixin",
     "CreativeModeInventoryScreenMixin",
-    "ClientLevelMixin",
-    "BowItemMixin",
-    "TridentItemMixin"
+    "SoundEngineMixin",
+    "LivingEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 0

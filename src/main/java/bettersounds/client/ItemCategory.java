@@ -16,21 +16,12 @@ public final class ItemCategory {
 		return (c >= 0 ? id.substring(c + 1) : id).toLowerCase(java.util.Locale.ROOT);
 	}
 
-	/** Jenis senjata/alat spesifik, atau null kalau bukan senjata/alat yang dikenal. */
+	/** Jenis senjata/alat vanilla, atau null kalau bukan salah satunya. */
 	public static String weapon(String p) {
 		if (p.isEmpty()) return null;
-		if (p.contains("katana")) return "katana";
-		if (p.contains("dagger") || p.contains("knife")) return "dagger";
-		if (p.contains("scythe")) return "scythe";
-		if (p.contains("sickle")) return "sickle";
-		if (p.contains("glaive") || p.contains("halberd")) return "glaive";
-		if (p.contains("gauntlet")) return "gauntlet";
-		if (p.contains("whip")) return "whip";
-		if (p.contains("staff") || p.contains("wand")) return "staff";
-		if (p.contains("club") || p.contains("hammer")) return "club";
 		if (p.equals("mace")) return "mace";
 		if (p.equals("trident")) return "trident";
-		if (p.contains("spear")) return "spear";
+		if (p.endsWith("spear")) return "spear";
 		if (p.endsWith("sword")) return "sword";
 		if (p.endsWith("pickaxe")) return "pickaxe";
 		if (p.endsWith("axe")) return "axe";
@@ -38,7 +29,8 @@ public final class ItemCategory {
 		if (p.endsWith("hoe")) return "hoe";
 		if (p.equals("crossbow")) return "crossbow";
 		if (p.equals("bow")) return "bow";
-		if (p.endsWith("rod") || p.equals("stick")) return "rods";
+		if (p.equals("fishing_rod") || p.equals("carrot_on_a_stick") || p.equals("warped_fungus_on_a_stick")
+				|| p.equals("stick") || p.equals("blaze_rod") || p.equals("breeze_rod")) return "rods";
 		return null;
 	}
 
@@ -64,12 +56,12 @@ public final class ItemCategory {
 		return "item";
 	}
 
-	/** Jenis senjata untuk suara hit (sama dengan nama folder suara combat); "general" kalau tidak dikenal. */
+	/** Jenis senjata untuk suara hit (sama dengan nama event); "general" untuk selain pedang, kapak, mace, tombak. */
 	public static String hitWeapon(String p) {
 		String w = weapon(p);
 		if (w == null) return "general";
 		switch (w) {
-			case "sword", "axe", "mace", "club", "dagger", "gauntlet", "glaive", "katana", "scythe", "sickle", "staff", "whip":
+			case "sword", "axe", "mace":
 				return w;
 			case "trident", "spear":
 				return "spear";
