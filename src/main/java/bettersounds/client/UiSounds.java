@@ -139,35 +139,6 @@ public final class UiSounds {
 		play(ModSounds.get(event), 1.0F, 0.8F);
 	}
 
-	private static final long[] SC = {0}, IO = {0}, IT = {0};
-
-	/** Urutan pencarian: jenis+bahan (mis. sword.iron), jenis (sword), lalu kategori cadangan. */
-	private static SoundEvent resolve(String base, ItemStack stack, String fallback) {
-		String p = ItemCategory.path(stack);
-		String w = ItemCategory.weapon(p);
-		String m = ItemCategory.material(p);
-		SoundEvent e = null;
-		if (w != null && !m.equals("general")) e = ModSounds.get(base + w + "." + m);
-		if (e == null && w != null) e = ModSounds.get(base + w);
-		if (e == null) e = ModSounds.get(base + fallback);
-		return e;
-	}
-
-	private static boolean playSelect(ItemStack stack) {
-		if (stack == null || stack.isEmpty()) return false;
-		SoundEvent ev = resolve("item.select.", stack, ItemCategory.fallback(stack));
-		SoundConfig.LOGGER.info("[select] {} -> {}", ItemCategory.path(stack), ev == null ? "null" : ev.location());
-		play(ev, 1.0F, 0.3F);
-		return true;
-	}
-
-	/** Suara saat mulai menarik busur / mengisi trident (hanya untuk pemain lokal). */
-	public static void itemUse(net.minecraft.world.entity.player.Player player, String event) {
-		Minecraft mc = Minecraft.getInstance();
-		if (mc == null || player != mc.player) return;
-		play(ModSounds.get(event), 1.0F, 0.8F);
-	}
-
 	/** Suara milik item itu sendiri: untuk item blok, suara pasang blok tersebut. */
 	private static boolean playOwn(ItemStack stack) {
 		if (stack == null || stack.isEmpty()) return false;
