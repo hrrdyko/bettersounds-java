@@ -63,8 +63,10 @@ public final class ItemCategory {
 		switch (w) {
 			case "sword", "axe", "mace":
 				return w;
-			case "trident", "spear":
+			case "spear":
 				return "spear";
+			case "trident":
+				return "trident"; // belum ada suara hit trident: suara vanilla yang dipakai
 			default:
 				return "general";
 		}

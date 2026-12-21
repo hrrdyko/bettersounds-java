@@ -22,15 +22,17 @@ Pack asli: https://www.curseforge.com/minecraft-bedrock/texture-packs/better-sou
   - Klik **Apply** untuk menyimpan dan me-reload suara. Semuanya tersimpan di `config/bettersounds/` dan dimuat otomatis oleh mod, tanpa resource pack terpisah.
 
 ## Suara combat
-- Suara senjata dan alat vanilla: ayunan (swing) per jenis dan bahan (pedang dan kapak: kayu, batu, tembaga, besi, emas, diamond, netherite; juga pickaxe, trident, mace, tombak, tangan kosong), suara saat item dipilih (select), suara menarik busur dan mengisi trident (use), dan suara hit per senjata (pedang, kapak, mace, tombak/trident, umum) untuk serangan biasa, kritikal, knockback, sweep, dan lemah.
-- Suara hit mengikuti senjata yang dipegang pemain.
+- Swing: pedang dan kapak per bahan (kayu, batu, tembaga, besi, emas, diamond, netherite), mace, tombak, trident, tangan kosong / item biasa.
+- Select (pilih di hotbar): pedang dan pickaxe per bahan, kapak, mace, tombak, trident, shovel, hoe, busur, crossbow.
+- Use: menarik busur dan mengisi trident.
+- Hit (mengikuti senjata yang dipegang): pedang (kuat, kritikal, lemah, sweep, knockback), kapak (biasa, kritikal), mace (keras, kritikal, lemah), tombak (kuat, kritikal, lemah). Senjata lain memakai suara vanilla.
+- Event vanilla yang diganti: panah kena dan ditembak, lempar trident, ambil orb XP, naik level.
 - Semua suara ini muncul di tab **Combat** dan bisa diatur (volume, pitch, ganti suara) seperti event lain.
-- Pengaturan bawaan: saat pertama kali dipasang, mod memasang config dan library suara bawaan (suara UI pilihan pembuat).
 
 ## Library & editor
 - Impor suara sendiri lewat tombol **Files** / **Folder** di halaman Library, atau drag & drop file **.ogg, .mp3, .wav**, folder, atau **.zip** ke jendela game.
 - Folder atau .zip berisi banyak suara menjadi **grup**: saat dipilih untuk suatu event, variannya diputar acak (seperti suara stone bawaan).
-- Dropdown tiap event punya pilihan **Default** (Better Sounds), **Vanilla** (suara asli Minecraft), atau item Library. Tombol **Set all shown** mengubah semua baris hasil pencarian sekaligus.
+- Dropdown tiap event punya pilihan **Default** (Better Sounds), **Vanilla** (suara asli Minecraft), atau item Library.
 - Di halaman **Library**, klik **Edit** untuk mengganti nama, memotong (trim), mengubah kecepatan (0.25x-4x), dan volume (0-1000%) langsung di dalam game. Untuk grup (folder), Edit membuka daftar isinya: ganti nama folder, putar, ganti nama, edit, atau hapus tiap file.
 - Klik nama suara (di daftar event maupun Library) untuk memutarnya.
 - Klik **Apply** supaya suara hasil edit dipakai game (dirender ke `config/bettersounds/rendered/`).

@@ -18,7 +18,7 @@ public class BetterSoundsClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-		SoundConfig.installDefaultsIfFirstRun();
+		SoundConfig.migrateOldDefaults();
 		SoundConfig startCfg = SoundConfig.load();
 		SoundRuntime.rebuild(startCfg);
 		try {

@@ -21,6 +21,7 @@ import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -199,30 +200,46 @@ public final class SoundConfig {
 	}
 
 	/**
-	 * Saat pertama kali dipasang (belum ada config.json), menyalin pengaturan bawaan dari dalam mod:
-	 * config.json, library suara, dan hasil render-nya.
-	 * @return true kalau default baru saja dipasang.
+	 * Versi alpha sebelumnya menyalin pengaturan bawaan ke config pengguna (event bertanda hijau dan
+	 * file di Library). Sekarang suara itu sudah jadi suara bawaan di dalam mod, jadi salinan lamanya
+	 * dibersihkan sekali: entri yang masih sama dengan bawaan lama dihapus, begitu juga file Library
+	 * bawaan yang tidak dipakai event lain.
 	 */
-	public static boolean installDefaultsIfFirstRun() {
-		if (Files.exists(FILE)) return false;
+	private static final String[][] OLD_DEFAULTS = {
+			{"bettersounds:ui.gui_close", "open_click.ogg"}, {"bettersounds:ui.gui_open", "close_click.ogg"},
+			{"bettersounds:ui.hotbar_scroll", "shutter_2.ogg"}, {"bettersounds:ui.hover", "gear_tick.ogg"},
+			{"bettersounds:ui.inventory_close", "open_click.ogg"}, {"bettersounds:ui.inventory_open", "bubble_click.ogg"},
+			{"bettersounds:ui.slider_scroll", "shutter_2.ogg"}, {"bettersounds:ui.world_join", "close_click.ogg"},
+			{"ui.button.click", "immersive_button_click.mp3"}};
+	private static final String[] OLD_DEFAULT_FILES = {"gui_open.ogg", "close_click.ogg", "level_up.ogg",
+			"bubble_click.ogg", "gear_tick.ogg", "immersive_button_click.mp3", "shutter_2.ogg", "game_reward.ogg",
+			"scroll.mp3", "open_click.ogg", "shutter_1.ogg"};
+
+	public static void migrateOldDefaults() {
+		Path flag = DIR.resolve(".defaults-v2");
+		if (Files.exists(flag)) return;
 		try {
-			Path src = FabricLoader.getInstance().getModContainer("bettersounds").orElseThrow()
-					.findPath("assets/bettersounds/defaults").orElse(null);
-			if (src == null) return false;
 			Files.createDirectories(DIR);
-			try (Stream<Path> s = Files.walk(src)) {
-				for (Path p : (Iterable<Path>) s.filter(Files::isRegularFile)::iterator) {
-					Path target = DIR.resolve(src.relativize(p).toString());
-					Files.createDirectories(target.getParent());
-					Files.copy(p, target, StandardCopyOption.REPLACE_EXISTING);
+			if (Files.exists(FILE)) {
+				SoundConfig c = load();
+				for (String[] d : OLD_DEFAULTS) {
+					Entry e = c.entries.get(d[0]);
+					if (e != null && d[1].equals(e.choice)) c.entries.remove(d[0]);
 				}
+				Set<String> used = new HashSet<>();
+				for (Entry e : c.entries.values()) used.add(e.choice);
+				for (String f : OLD_DEFAULT_FILES) {
+					if (used.contains(f)) continue;
+					Files.deleteIfExists(LIBRARY_DIR.resolve(f));
+					Files.deleteIfExists(RENDER_DIR.resolve(stem(f) + ".wav"));
+					c.edits.remove(f);
+				}
+				c.save();
+				invalidateLibrary();
 			}
-			invalidateLibrary();
-			LOGGER.info("Pengaturan bawaan Better Sounds dipasang");
-			return true;
+			Files.writeString(flag, "1");
 		} catch (Exception e) {
-			LOGGER.warn("Gagal memasang pengaturan bawaan", e);
-			return false;
+			LOGGER.warn("Gagal membersihkan pengaturan bawaan lama", e);
 		}
 	}
 

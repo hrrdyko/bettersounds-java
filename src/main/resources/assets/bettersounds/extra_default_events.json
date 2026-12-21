@@ -1,37 +1,42 @@
 {
  "entity.arrow.hit": {
   "sounds": [
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_01",
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_02",
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_03",
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_04",
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_05",
-   "bettersounds:combat/vanilla/entity/arrow/hit/arrow_hit_06"
+   "bettersounds:combat/arrow/hit/01",
+   "bettersounds:combat/arrow/hit/02",
+   "bettersounds:combat/arrow/hit/03",
+   "bettersounds:combat/arrow/hit/04",
+   "bettersounds:combat/arrow/hit/05",
+   "bettersounds:combat/arrow/hit/06"
   ]
  },
  "entity.arrow.shoot": {
   "sounds": [
-   "bettersounds:combat/vanilla/entity/arrow/shoot/arrow_shoot_01",
-   "bettersounds:combat/vanilla/entity/arrow/shoot/arrow_shoot_02",
-   "bettersounds:combat/vanilla/entity/arrow/shoot/arrow_shoot_03"
+   "bettersounds:combat/arrow/shoot/01",
+   "bettersounds:combat/arrow/shoot/02",
+   "bettersounds:combat/arrow/shoot/03"
   ]
  },
  "entity.experience_orb.pickup": {
   "sounds": [
-   "bettersounds:combat/vanilla/entity/experience_orb/pickup/experience_orb_pickup"
+   "bettersounds:combat/experience_orb/pickup/01"
   ]
  },
  "entity.player.levelup": {
   "sounds": [
-   "bettersounds:combat/vanilla/entity/player/levelup/levelup"
+   "bettersounds:combat/player/levelup/01"
   ]
  },
  "item.trident.throw": {
   "sounds": [
-   "bettersounds:combat/vanilla/item/trident/throw/trident_throw_01",
-   "bettersounds:combat/vanilla/item/trident/throw/trident_throw_02",
-   "bettersounds:combat/vanilla/item/trident/throw/trident_throw_03",
-   "bettersounds:combat/vanilla/item/trident/throw/trident_throw_04"
+   "bettersounds:combat/trident/trident_throwing_sound/01",
+   "bettersounds:combat/trident/trident_throwing_sound/02",
+   "bettersounds:combat/trident/trident_throwing_sound/03",
+   "bettersounds:combat/trident/trident_throwing_sound/04"
+  ]
+ },
+ "ui.button.click": {
+  "sounds": [
+   "bettersounds:defaults/immersive_button_click"
   ]
  }
 }

@@ -30,11 +30,7 @@ public final class CombatSounds {
 
 		String weapon = ItemCategory.hitWeapon(ItemCategory.path(mc.player.getMainHandItem()));
 		SoundEvent ev = ModSounds.get("combat.hit." + weapon + "." + type);
-		if (ev == null) ev = ModSounds.get("combat.hit.general." + type);
-		if (ev == null) {
-			SoundConfig.LOGGER.warn("[hit] tidak ada event untuk {} {}", weapon, type);
-			return false;
-		}
+		if (ev == null) return false; // tidak ada suara khusus: biarkan suara vanilla
 		SoundConfig.LOGGER.info("[hit] {} ({}) -> {}", id, weapon, ev.location());
 		// getVolume()/getPitch() belum boleh dipanggil di sini: suaranya belum di-resolve oleh game
 		UiSounds.play(ev, 0.95F + java.util.concurrent.ThreadLocalRandom.current().nextFloat() * 0.1F, 1.0F);

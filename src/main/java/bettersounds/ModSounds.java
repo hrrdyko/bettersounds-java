@@ -25,9 +25,9 @@ public final class ModSounds {
 	public static SoundEvent WORLD_JOIN;
 
 	/** Kategori item untuk suara ayunan (swing) dan suara saat item dipilih di hotbar. */
-	public static final String[] SWING = {"sword", "axe", "pickaxe", "shovel", "hoe", "trident", "mace", "fist", "item"};
-	public static final String[] SELECT = {"sword", "axe", "pickaxe", "shovel", "hoe", "trident", "mace",
-			"armor", "block", "shield", "item"};
+	// suara senjata/alat lainnya (sword, axe, mace, spear, trident, ...) didaftarkan dari mod_events.json
+	public static final String[] SWING = {"fist", "item"};
+	public static final String[] SELECT = {"armor", "block", "shield", "item"};
 
 	private static final Map<String, SoundEvent> MAP = new HashMap<>();
 
