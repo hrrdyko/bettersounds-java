@@ -40,6 +40,29 @@ public final class UiSounds {
 	}
 
 	/**
+	 * Suara combat (swing, hit, select, use) diputar di posisi pemain lewat level, sama seperti suara
+	 * serangan vanilla (kategori Players). Kalau belum ada dunia, jatuh ke pemutaran UI biasa.
+	 */
+	public static void playAtPlayer(SoundEvent ev, float pitch, float volume) {
+		Minecraft mc = Minecraft.getInstance();
+		if (mc == null) return;
+		if (ev == null) {
+			SoundConfig.LOGGER.warn("Event suara combat belum terdaftar (null), dilewati");
+			return;
+		}
+		if (mc.level == null || mc.player == null) {
+			play(ev, pitch, volume);
+			return;
+		}
+		try {
+			mc.level.playSound(mc.player, mc.player.getX(), mc.player.getY(), mc.player.getZ(), ev,
+					net.minecraft.sounds.SoundSource.PLAYERS, volume, pitch);
+		} catch (Throwable t) {
+			SoundConfig.LOGGER.warn("Gagal memutar suara combat {}", ev.location(), t);
+		}
+	}
+
+	/**
 	 * Pratinjau sebuah event dengan volume dan pitch dari slider (belum disimpan).
 	 * Volume dasar 0.5 supaya rentang 0-200% terdengar bertahap (volume akhir dibatasi 1.0 oleh game).
 	 */
@@ -103,7 +126,7 @@ public final class UiSounds {
 		SoundEvent ev = held.isEmpty() ? ModSounds.get("item.swing.fist") : resolve("item.swing.", held, "item");
 		SoundConfig.LOGGER.info("[swing] {} -> {}", ItemCategory.path(held).isEmpty() ? "(kosong)" : ItemCategory.path(held),
 				ev == null ? "null" : ev.location());
-		play(ev, 1.0F, 0.7F);
+		playAtPlayer(ev, 1.0F, 0.7F);
 	}
 
 	private static final long[] SC = {0}, IO = {0}, IT = {0};
@@ -124,7 +147,7 @@ public final class UiSounds {
 		if (stack == null || stack.isEmpty()) return false;
 		SoundEvent ev = resolve("item.select.", stack, ItemCategory.fallback(stack));
 		SoundConfig.LOGGER.info("[select] {} -> {}", ItemCategory.path(stack), ev == null ? "null" : ev.location());
-		play(ev, 1.0F, 0.3F);
+		playAtPlayer(ev, 1.0F, 0.3F);
 		return true;
 	}
 
@@ -136,7 +159,7 @@ public final class UiSounds {
 		String event = p.equals("bow") ? "item.use.bow_charge" : p.equals("trident") ? "item.use.trident_charge" : null;
 		if (event == null) return;
 		SoundConfig.LOGGER.info("[use] {} -> {}", p, event);
-		play(ModSounds.get(event), 1.0F, 0.8F);
+		playAtPlayer(ModSounds.get(event), 1.0F, 0.8F);
 	}
 
 	/** Suara milik item itu sendiri: untuk item blok, suara pasang blok tersebut. */
