@@ -35,7 +35,7 @@ public final class UiSounds {
 		try {
 			mc.getSoundManager().play(SimpleSoundInstance.forUI(ev, pitch, volume));
 		} catch (Throwable t) {
-			SoundConfig.LOGGER.debug("Gagal memutar suara UI", t);
+			SoundConfig.LOGGER.warn("Gagal memutar suara {}", ev.location(), t);
 		}
 	}
 

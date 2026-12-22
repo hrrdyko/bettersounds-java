@@ -47,7 +47,16 @@ public class BetterSoundsClient implements ClientModInitializer {
 						.executes(ctx -> {
 							openNext = true; // dibuka di tick berikutnya, setelah layar chat tertutup
 							return 1;
-						})));
+						})
+						// /bettersounds test -> putar suara hit pedang + tampilkan hook mana yang sudah terpanggil
+						.then(LiteralArgumentBuilder.<FabricClientCommandSource>literal("test")
+								.executes(ctx -> {
+									String msg = Diag.report();
+									UiSounds.play(bettersounds.ModSounds.get("combat.hit.sword.strong"));
+									SoundConfig.LOGGER.info(msg);
+									ctx.getSource().sendFeedback(net.minecraft.network.chat.Component.literal(msg));
+									return 1;
+								}))));
 
 		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
 			// suara pindah slot hotbar: dicek tiap tick (tanpa mixin)
